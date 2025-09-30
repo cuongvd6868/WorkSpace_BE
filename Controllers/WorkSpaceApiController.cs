@@ -20,7 +20,7 @@ namespace WorkSpace.Controllers
         [HttpGet]
         public async Task<IActionResult> GetAllWorkSpaceAsync()
         {
-            var ws = await _workSpacesRepository.GetAllWorkSpacesAsync();
+            var ws = await _workSpacesRepository.GetAllAsync();
             return Ok(ws);
         }
 
@@ -28,7 +28,7 @@ namespace WorkSpace.Controllers
         [Route("{id}")]
         public async Task<IActionResult> GetWorkSpaceByIdAsync(int id)
         {
-            var ws = await _workSpacesRepository.GetWorkSpaceByIdAsync(id);
+            var ws = await _workSpacesRepository.GetByIdAsync(id);
             if (ws == null)
             {
                 return NotFound();
@@ -44,7 +44,7 @@ namespace WorkSpace.Controllers
                 return BadRequest();
             }
             var workSpace = workSpaceDto.ToWorkSpaceFromCreateDTO();
-            await _workSpacesRepository.AddWorkSpaceAsync(workSpace);
+            await _workSpacesRepository.AddAsync(workSpace);
             return CreatedAtAction(nameof(GetWorkSpaceByIdAsync), new { id = workSpace.Id }, workSpace);
         }
 
@@ -62,7 +62,7 @@ namespace WorkSpace.Controllers
             //    return NotFound();
             //}
             var workSpace = workSpaceDto.ToWorkSpaceFromUpdateDTO();
-            await _workSpacesRepository.UpdateWorkSpaceAsync(id, workSpace);
+            await _workSpacesRepository.UpdateAsync( workSpace);
             return NoContent();
         }
 
@@ -70,12 +70,12 @@ namespace WorkSpace.Controllers
         [Route("{id}")]
         public async Task<IActionResult> DeleteWorkSpaceAsync(int id)
         {
-            var existingWorkSpace = await _workSpacesRepository.GetWorkSpaceByIdAsync(id);
+            var existingWorkSpace = await _workSpacesRepository.GetByIdAsync(id);
             if (existingWorkSpace == null)
             {
                 return NotFound();
             }
-            await _workSpacesRepository.DeleteWorkSpaceAsync(id);
+            await _workSpacesRepository.DeleteAsync(id);
             return NoContent();
         }
     }

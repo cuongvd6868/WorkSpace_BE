@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\DoAn\\WorkSpace\\WorkSpace\\WorkSpace.csproj": {}
+    "D:\\SEP490\\WorkSpace_BE\\WorkSpace.csproj": {}
   },
   "projects": {
-    "D:\\DoAn\\WorkSpace\\WorkSpace\\WorkSpace.csproj": {
+    "D:\\SEP490\\WorkSpace_BE\\WorkSpace.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\DoAn\\WorkSpace\\WorkSpace\\WorkSpace.csproj",
+        "projectUniqueName": "D:\\SEP490\\WorkSpace_BE\\WorkSpace.csproj",
         "projectName": "WorkSpace",
-        "projectPath": "D:\\DoAn\\WorkSpace\\WorkSpace\\WorkSpace.csproj",
-        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "D:\\DoAn\\WorkSpace\\WorkSpace\\obj\\",
+        "projectPath": "D:\\SEP490\\WorkSpace_BE\\WorkSpace.csproj",
+        "packagesPath": "C:\\Users\\PHU HUNG\\.nuget\\packages\\",
+        "outputPath": "D:\\SEP490\\WorkSpace_BE\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\PHU HUNG\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -43,8 +43,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.200"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -130,7 +129,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.302/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

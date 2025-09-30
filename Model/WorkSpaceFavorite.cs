@@ -1,8 +1,10 @@
-﻿namespace WorkSpace.Model
+﻿using WorkSpace.Commom.Ipl;
+
+namespace WorkSpace.Model
 {
-    public class WorkSpaceFavorite
+    public class WorkSpaceFavorite : BaseEntity
     {
-        public int Id { get; set; }
+        
         public string UserId { get; set; }
         public int WorkspaceId { get; set; }
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;

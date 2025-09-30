@@ -19,7 +19,7 @@ namespace WorkSpace.Controllers
         [HttpGet]
         public async Task<IActionResult> GetAllWorkSpaceAsync()
         {
-            var ws = await _workSpacesRepository.GetAllWorkSpacesAsync();
+            var ws = await _workSpacesRepository.GetAllAsync();
             return Ok(ws);
         }
     }

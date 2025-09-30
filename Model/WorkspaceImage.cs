@@ -1,11 +1,12 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
+using WorkSpace.Commom.Ipl;
 
 namespace WorkSpace.Model
 {
-    public class WorkspaceImage
+    public class WorkspaceImage : BaseEntity
     {
-        public int Id { get; set; }
+        
         public int WorkspaceId { get; set; }
 
         [Required]

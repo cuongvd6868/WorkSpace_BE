@@ -1,10 +1,11 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using WorkSpace.Commom.Ipl;
 
-namespace WorkSpace.Model
+namespace WorkSpace.Model 
 {
-    public class Review
+    public class Review : BaseEntity
     {
-        public int Id { get; set; }
+        
         public int BookingId { get; set; }
         public string UserId { get; set; }
         public int WorkspaceId { get; set; }

@@ -1,11 +1,12 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
+using WorkSpace.Commom.Ipl;
 
 namespace WorkSpace.Model
 {
-    public class HostProfile
+    public class HostProfile : BaseEntity
     {
-        public int Id { get; set; }
+        
         public string UserId { get; set; }
 
         [MaxLength(255)]

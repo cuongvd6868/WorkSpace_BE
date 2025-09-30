@@ -1,10 +1,11 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using WorkSpace.Commom.Ipl;
 
 namespace WorkSpace.Model
 {
-    public class WorkSpaces
+    public class WorkSpaces : BaseEntity
     {
-        public int Id { get; set; }
+        
 
         [Required]
         [MaxLength(255)]

@@ -1,0 +1,376 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SEP490\\WorkSpace_BE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\repositories\\ipl\\workspacesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:repositories\\ipl\\workspacesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\commom\\ipl\\basegenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:commom\\ipl\\basegenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\repositories\\ipl\\workspacefavoriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:repositories\\ipl\\workspacefavoriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\controllers\\workspaceapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:controllers\\workspaceapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\controllers\\workspaceodatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:controllers\\workspaceodatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\controllers\\workspacefavoritecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:controllers\\workspacefavoritecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\repositories\\iworkspacerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:repositories\\iworkspacerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\model\\amenity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:model\\amenity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\mappers\\workspacemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:mappers\\workspacemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\commom\\ipl\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:commom\\ipl\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\commom\\ipl\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:commom\\ipl\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|d:\\sep490\\workspace_be\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C3CD42-7916-46FE-9825-46CD1F89BD13}|WorkSpace.csproj|solutionrelative:model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 38,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:21:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:23:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WorkSpaceFavoriteRepository.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Repositories\\Ipl\\WorkSpaceFavoriteRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Ipl\\WorkSpaceFavoriteRepository.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Repositories\\Ipl\\WorkSpaceFavoriteRepository.cs",
+              "RelativeToolTip": "Repositories\\Ipl\\WorkSpaceFavoriteRepository.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:39:58.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkSpacesRepository.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Repositories\\Ipl\\WorkSpacesRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Ipl\\WorkSpacesRepository.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Repositories\\Ipl\\WorkSpacesRepository.cs",
+              "RelativeToolTip": "Repositories\\Ipl\\WorkSpacesRepository.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAwAoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:21:22.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseGenericRepository.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Commom\\Ipl\\BaseGenericRepository.cs",
+              "RelativeDocumentMoniker": "Commom\\Ipl\\BaseGenericRepository.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Commom\\Ipl\\BaseGenericRepository.cs",
+              "RelativeToolTip": "Commom\\Ipl\\BaseGenericRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAgAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:54:20.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkSpaceApiController.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Controllers\\WorkSpaceApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WorkSpaceApiController.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Controllers\\WorkSpaceApiController.cs",
+              "RelativeToolTip": "Controllers\\WorkSpaceApiController.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAIwE0AAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:08:55.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WorkSpaceFavoriteController.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Controllers\\WorkSpaceFavoriteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WorkSpaceFavoriteController.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Controllers\\WorkSpaceFavoriteController.cs",
+              "RelativeToolTip": "Controllers\\WorkSpaceFavoriteController.cs",
+              "ViewState": "AQIAAD8AAAAAAAAAAAA7wAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:17:30.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkSpaceOdataController.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Controllers\\WorkSpaceOdataController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WorkSpaceOdataController.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Controllers\\WorkSpaceOdataController.cs",
+              "RelativeToolTip": "Controllers\\WorkSpaceOdataController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAA8wBgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:17:33.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IWorkSpaceRepository.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Repositories\\IWorkSpaceRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IWorkSpaceRepository.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Repositories\\IWorkSpaceRepository.cs",
+              "RelativeToolTip": "Repositories\\IWorkSpaceRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAUAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:17:44.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Amenity.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Model\\Amenity.cs",
+              "RelativeDocumentMoniker": "Model\\Amenity.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Model\\Amenity.cs",
+              "RelativeToolTip": "Model\\Amenity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:17:28.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WorkSpaceMapper.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Mappers\\WorkSpaceMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\WorkSpaceMapper.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Mappers\\WorkSpaceMapper.cs",
+              "RelativeToolTip": "Mappers\\WorkSpaceMapper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:17:26.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Model\\Address.cs",
+              "RelativeDocumentMoniker": "Model\\Address.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Model\\Address.cs",
+              "RelativeToolTip": "Model\\Address.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:54:32.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Commom\\Ipl\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Commom\\Ipl\\IGenericRepository.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Commom\\Ipl\\IGenericRepository.cs",
+              "RelativeToolTip": "Commom\\Ipl\\IGenericRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:54:22.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\SEP490\\WorkSpace_BE\\Commom\\Ipl\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Commom\\Ipl\\BaseEntity.cs",
+              "ToolTip": "D:\\SEP490\\WorkSpace_BE\\Commom\\Ipl\\BaseEntity.cs",
+              "RelativeToolTip": "Commom\\Ipl\\BaseEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:54:17.605Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 358,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

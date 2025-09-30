@@ -1,10 +1,11 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using WorkSpace.Commom.Ipl;
 
 namespace WorkSpace.Model
 {
-    public class BookingStatus
+    public class BookingStatus : BaseEntity
     {
-        public int Id { get; set; }
+        
 
         [Required]
         [MaxLength(50)]

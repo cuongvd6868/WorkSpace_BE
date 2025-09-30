@@ -1,10 +1,11 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using WorkSpace.Commom.Ipl;
 
 namespace WorkSpace.Model
 {
-    public class Post
+    public class Post : BaseEntity
     {
-        public int Id { get; set; }
+        
         public string Title { get; set; }
         public string ContentMarkdown { get; set; }
         public string ContentHtml { get; set; }

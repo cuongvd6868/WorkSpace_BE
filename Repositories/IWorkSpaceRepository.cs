@@ -1,14 +1,11 @@
-﻿using WorkSpace.Model;
+﻿using WorkSpace.Commom.Ipl;
+using WorkSpace.Model;
 
 namespace WorkSpace.Repositories
 {
-    public interface IWorkSpacesRepository
+    public interface IWorkSpacesRepository : IGenericRepository<WorkSpaces>
     {
-        Task<WorkSpaces> GetWorkSpaceByIdAsync(int id);
-        Task<IEnumerable<WorkSpaces>> GetAllWorkSpacesAsync();
-        Task AddWorkSpaceAsync(WorkSpaces workspace);
-        Task UpdateWorkSpaceAsync(int id, WorkSpaces workspace);
-        Task DeleteWorkSpaceAsync(int id);
+       
         Task<IEnumerable<WorkspaceImage>> GetWorkspaceImagesAsync(int workspaceId);
     }
 }

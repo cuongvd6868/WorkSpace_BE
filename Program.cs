@@ -9,6 +9,7 @@ using System.Text;
 using System.Text.Json.Serialization;
 using VNPAY.NET;
 using WorkSpace.Data;
+using WorkSpace.Middlewares;
 using WorkSpace.Model;
 using WorkSpace.Repositories;
 using WorkSpace.Repositories.Ipl;
@@ -89,6 +90,7 @@ app.UseCors(builder =>
            .AllowCredentials()
            .SetIsOriginAllowed(origin => true);
 });
+app.UseMiddleware<ErrorHandlingMiddleware>();
 
 app.UseHttpsRedirection();
 app.UseAuthentication();

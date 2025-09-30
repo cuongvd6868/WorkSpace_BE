@@ -1,11 +1,10 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using WorkSpace.Commom.Ipl;
 
 namespace WorkSpace.Model
 {
-    public class Address
+    public class Address : BaseEntity
     {
-        public int Id { get; set; }
-
         [Required]
         [MaxLength(255)]
         public string Street { get; set; }

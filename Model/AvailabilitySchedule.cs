@@ -1,10 +1,11 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using WorkSpace.Commom.Ipl;
 
 namespace WorkSpace.Model
 {
-    public class AvailabilitySchedule
+    public class AvailabilitySchedule : BaseEntity
     {
-        public int Id { get; set; }
+        
         public int WorkspaceId { get; set; }
 
         public DayOfWeek DayOfWeek { get; set; }

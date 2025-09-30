@@ -1,10 +1,11 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using WorkSpace.Commom.Ipl;
 
 namespace WorkSpace.Model
 {
-    public class BlockedTimeSlot
+    public class BlockedTimeSlot : BaseEntity
     {
-        public int Id { get; set; }
+        
         public int WorkspaceId { get; set; }
 
         public DateTime StartTime { get; set; }

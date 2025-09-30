@@ -1,8 +1,10 @@
-﻿namespace WorkSpace.Model
+﻿using WorkSpace.Commom.Ipl;
+
+namespace WorkSpace.Model
 {
-    public class PromotionUsage
+    public class PromotionUsage : BaseEntity
     {
-        public int Id { get; set; }
+        
         public int PromotionId { get; set; }
         public int BookingId { get; set; }
         public string UserId { get; set; }

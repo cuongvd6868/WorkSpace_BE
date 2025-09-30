@@ -1,12 +1,11 @@
 {
   "Version": 1,
-  "Hash": "wuk9pZSXo9VshvJYPDRLeJLNNtuEbPLaOASdwpbGwBI=",
+  "Hash": "bWrHO/qq2elbVnafzEYB5qf7yXlJVx2C+VjfnQm6SRA=",
   "Source": "WorkSpace",
   "BasePath": "_content/WorkSpace",
   "Mode": "Default",
   "ManifestType": "Build",
   "ReferencedProjectsConfiguration": [],
   "DiscoveryPatterns": [],
-  "Assets": [],
-  "Endpoints": []
+  "Assets": []
 }
